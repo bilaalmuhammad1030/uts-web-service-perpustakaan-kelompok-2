@@ -12,9 +12,9 @@ Membantu siswa menemukan buku, memeriksa stok, dan mengetahui lokasi rak sebelum
 
 ## Demo online untuk presentasi
 
-**[Buka Demo Website](https://match-simpsons-referred-mother.trycloudflare.com)**
+**[Buka Demo Website](https://flexibility-perform-specialists-specific.trycloudflare.com)**
 
-[Katalog siswa](https://match-simpsons-referred-mother.trycloudflare.com) · [Login petugas](https://match-simpsons-referred-mother.trycloudflare.com/petugas) · [API buku](https://match-simpsons-referred-mother.trycloudflare.com/api/v1/buku)
+[Katalog siswa](https://flexibility-perform-specialists-specific.trycloudflare.com) · [Login petugas](https://flexibility-perform-specialists-specific.trycloudflare.com/petugas) · [API buku](https://flexibility-perform-specialists-specific.trycloudflare.com/api/v1/buku)
 
 Anggota kelompok dapat membuka link di atas dari browser tanpa memasang aplikasi. Link bersifat publik; fitur petugas tetap memerlukan login. Kata sandi dibagikan secara pribadi, bukan di GitHub.
 
